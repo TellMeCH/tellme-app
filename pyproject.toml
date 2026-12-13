@@ -6,7 +6,7 @@ authors = [{name = "altogi", email = "alvaro.tomasgil@tell-me.ch"}]
 requires-python = ">=3.12,<3.13"
 
 dependencies = [
-    "django>=5.2.6",
+    "django>=5.2.20",
     "djangorestframework>=3.16.1",
     "psycopg2-binary>=2.9.10",
     "firebase-admin>=7.1.0",
