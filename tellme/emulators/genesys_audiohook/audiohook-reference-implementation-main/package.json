@@ -22,7 +22,7 @@
     "cdk": "cdk"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.39.0",
+    "aws-cdk-lib": "^2.279.0",
     "configparser": "^0.3.10",
     "constructs": "^10.1.89",
     "dotenv": "^16.0.1",
